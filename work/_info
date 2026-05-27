@@ -1,0 +1,394 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vAdd
+Z0 !s110 1779388620
+!i10b 1
+!s100 lTG[^z`G7e1X?]ZJXG<M_1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I`ekz@:g3A6OE^TzzaeQTc2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/Dani uwu/Desktop/mips
+w1731807106
+8C:/Users/Dani uwu/Desktop/mips/Add.v
+FC:/Users/Dani uwu/Desktop/mips/Add.v
+!i122 31
+L0 3 9
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1779388620.000000
+!s107 C:/Users/Dani uwu/Desktop/mips/Add.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/Add.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+n@add
+vALU
+R0
+!i10b 1
+!s100 ]c@kn:R[YhXZ4HL^57gZK0
+R1
+Ie68XXZ:ZlWjn?R:h@D=f>2
+R2
+R3
+w1732417046
+8C:/Users/Dani uwu/Desktop/mips/ALU.v
+FC:/Users/Dani uwu/Desktop/mips/ALU.v
+!i122 32
+L0 3 52
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Dani uwu/Desktop/mips/ALU.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/ALU.v|
+!i113 1
+R6
+R7
+n@a@l@u
+vALU_control
+R0
+!i10b 1
+!s100 SNiYGHcDgHz97@Ai:hjl52
+R1
+IT>OfW1aJ5CeXGFzXLYO?:3
+R2
+R3
+w1732417279
+8C:/Users/Dani uwu/Desktop/mips/ALUcontrol.v
+FC:/Users/Dani uwu/Desktop/mips/ALUcontrol.v
+!i122 33
+L0 3 81
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Dani uwu/Desktop/mips/ALUcontrol.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/ALUcontrol.v|
+!i113 1
+R6
+R7
+n@a@l@u_control
+vBanco
+R0
+!i10b 1
+!s100 M2S;CEJHE`hb[SS`UInXV2
+R1
+INgB3^>R9CKLg=8ae214gm1
+R2
+R3
+w1732410575
+8C:/Users/Dani uwu/Desktop/mips/BR.v
+FC:/Users/Dani uwu/Desktop/mips/BR.v
+!i122 34
+L0 3 27
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Dani uwu/Desktop/mips/BR.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/BR.v|
+!i113 1
+R6
+R7
+n@banco
+vEX_MEM_Buffer
+Z8 !s110 1779388621
+!i10b 1
+!s100 80JiUdJDT6j;dnnVMLE^R1
+R1
+IC_zWSzJ;nOSI;YU;WIT892
+R2
+R3
+w1732420519
+8C:/Users/Dani uwu/Desktop/mips/bufferExMem.v
+FC:/Users/Dani uwu/Desktop/mips/bufferExMem.v
+!i122 35
+Z9 L0 3 22
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Dani uwu/Desktop/mips/bufferExMem.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/bufferExMem.v|
+!i113 1
+R6
+R7
+n@e@x_@m@e@m_@buffer
+vID_EX_Buffer
+R8
+!i10b 1
+!s100 ]i^INedL9iN8G`lEBZg:N2
+R1
+I]8lCfS7XSHFAoRf>m9>IJ3
+R2
+R3
+w1732420294
+8C:/Users/Dani uwu/Desktop/mips/bufferIdEx.v
+FC:/Users/Dani uwu/Desktop/mips/bufferIdEx.v
+!i122 36
+L0 3 25
+R4
+r1
+!s85 0
+31
+Z10 !s108 1779388621.000000
+!s107 C:/Users/Dani uwu/Desktop/mips/bufferIdEx.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/bufferIdEx.v|
+!i113 1
+R6
+R7
+n@i@d_@e@x_@buffer
+vIF_ID_Buffer
+R8
+!i10b 1
+!s100 jkG>FNJGl0eC?>F9h=8ah1
+R1
+I4fOBchFL42oHbjYz3m[Ak3
+R2
+R3
+w1732420000
+8C:/Users/Dani uwu/Desktop/mips/bufferIfId.v
+FC:/Users/Dani uwu/Desktop/mips/bufferIfId.v
+!i122 37
+L0 3 12
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/Dani uwu/Desktop/mips/bufferIfId.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/bufferIfId.v|
+!i113 1
+R6
+R7
+n@i@f_@i@d_@buffer
+vInstMem
+R8
+!i10b 1
+!s100 FFB]g7PcHI021[hg;z6:>2
+R1
+IX9JnennOPWUE4IInLQU<S0
+R2
+R3
+w1732242483
+8C:/Users/Dani uwu/Desktop/mips/instMem.v
+FC:/Users/Dani uwu/Desktop/mips/instMem.v
+!i122 40
+Z11 L0 3 17
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/Dani uwu/Desktop/mips/instMem.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/instMem.v|
+!i113 1
+R6
+R7
+n@inst@mem
+vMEM_WB_Buffer
+R8
+!i10b 1
+!s100 d0fJ5?kIc7aTi7b]lN^=C1
+R1
+I6>hl2hYU=YWGQHbFN`A5H0
+R2
+R3
+w1732420772
+8C:/Users/Dani uwu/Desktop/mips/bufferMemWb.v
+FC:/Users/Dani uwu/Desktop/mips/bufferMemWb.v
+!i122 38
+R11
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/Dani uwu/Desktop/mips/bufferMemWb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/bufferMemWb.v|
+!i113 1
+R6
+R7
+n@m@e@m_@w@b_@buffer
+vmux2_1
+Z12 !s110 1779388622
+!i10b 1
+!s100 FWoMZTYM[3ZMWFYUjRD9d2
+R1
+IMUU0Wl@Un4T`1]e:XU^kA2
+R2
+R3
+w1732411279
+8C:/Users/Dani uwu/Desktop/mips/mux.v
+FC:/Users/Dani uwu/Desktop/mips/mux.v
+!i122 42
+L0 3 19
+R4
+r1
+!s85 0
+31
+Z13 !s108 1779388622.000000
+!s107 C:/Users/Dani uwu/Desktop/mips/mux.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/mux.v|
+!i113 1
+R6
+R7
+vPC
+R12
+!i10b 1
+!s100 F?7kB]dcL@8;<doZ3:mXP3
+R1
+Io<N:^k?6llUMkF:>8DURo2
+R2
+R3
+w1732400603
+8C:/Users/Dani uwu/Desktop/mips/PC.v
+FC:/Users/Dani uwu/Desktop/mips/PC.v
+!i122 43
+L0 3 15
+R4
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/Dani uwu/Desktop/mips/PC.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/PC.v|
+!i113 1
+R6
+R7
+n@p@c
+vRAM
+R12
+!i10b 1
+!s100 LJjfoZKT]kf>8OC[SWIVb3
+R1
+I5U^k6_@GY@l]z1l[DN5932
+R2
+R3
+w1732424304
+8C:/Users/Dani uwu/Desktop/mips/MemDatos.v
+FC:/Users/Dani uwu/Desktop/mips/MemDatos.v
+!i122 41
+R9
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/Dani uwu/Desktop/mips/MemDatos.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/MemDatos.v|
+!i113 1
+R6
+R7
+n@r@a@m
+vShiftLeft2
+R12
+!i10b 1
+!s100 `:Rc]cfj]MN;b6fXnYXYA1
+R1
+I2NfQ@TeT0hdHnkB@FXBQV0
+R2
+R3
+w1732419081
+8C:/Users/Dani uwu/Desktop/mips/shiftLeft2.v
+FC:/Users/Dani uwu/Desktop/mips/shiftLeft2.v
+!i122 44
+L0 3 8
+R4
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/Dani uwu/Desktop/mips/shiftLeft2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/shiftLeft2.v|
+!i113 1
+R6
+R7
+n@shift@left2
+vSignExtend
+R12
+!i10b 1
+!s100 35zEPmNJ[IhjV9ffL7UDM1
+R1
+I_EiXWdB]TYYIhzG0QP@:J2
+R2
+R3
+w1732418381
+8C:/Users/Dani uwu/Desktop/mips/signExtend.v
+FC:/Users/Dani uwu/Desktop/mips/signExtend.v
+!i122 45
+L0 3 6
+R4
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/Dani uwu/Desktop/mips/signExtend.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/signExtend.v|
+!i113 1
+R6
+R7
+n@sign@extend
+vSinglePath
+!s110 1779389025
+!i10b 1
+!s100 IXMUn?edf]0kW:hB6meah3
+R1
+I>K[DzP;Z6DT5TM8^lWS6?0
+R2
+R3
+w1779389017
+8C:/Users/Dani uwu/Desktop/mips/singlePath.v
+FC:/Users/Dani uwu/Desktop/mips/singlePath.v
+!i122 47
+L0 3 258
+R4
+r1
+!s85 0
+31
+!s108 1779389025.000000
+!s107 C:/Users/Dani uwu/Desktop/mips/singlePath.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/singlePath.v|
+!i113 1
+R6
+R7
+n@single@path
+vU_control
+R8
+!i10b 1
+!s100 SiRmX2;QaSR[R8h5L`JK@2
+R1
+IC9:dKfCIn<i[3@m_6hA^P2
+R2
+R3
+w1732417255
+8C:/Users/Dani uwu/Desktop/mips/control.v
+FC:/Users/Dani uwu/Desktop/mips/control.v
+!i122 39
+L0 3 73
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/Dani uwu/Desktop/mips/control.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Dani uwu/Desktop/mips/control.v|
+!i113 1
+R6
+R7
+n@u_control

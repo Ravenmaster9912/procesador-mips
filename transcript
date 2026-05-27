@@ -1,0 +1,39 @@
+vsim -gui work.SinglePath
+# vsim -gui work.SinglePath 
+# Start time: 11:27:50 on May 22,2026
+# Loading work.SinglePath
+# Loading work.mux2_1
+# Loading work.PC
+# Loading work.Add
+# Loading work.InstMem
+# Loading work.IF_ID_Buffer
+# Loading work.Banco
+# Loading work.SignExtend
+# Loading work.ID_EX_Buffer
+# Loading work.ShiftLeft2
+# Loading work.U_control
+# Loading work.ALU_control
+# Loading work.ALU
+# Loading work.EX_MEM_Buffer
+# Loading work.RAM
+# Loading work.MEM_WB_Buffer
+# ** Warning: (vsim-3015) [PCDPC] - Port size (32) does not match connection size (4) for port 'dato2'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/Add.v(5).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/add File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 105
+# ** Warning: (vsim-3015) [PCDPC] - Port size (5) does not match connection size (32) for port 'DE'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/BR.v(6).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/br File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 124
+# ** Warning: (vsim-3015) [PCDPC] - Port size (32) does not match connection size (5) for port 'wDest0_in'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/bufferIdEx.v(9).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/idExB File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 139
+# ** Warning: (vsim-3015) [PCDPC] - Port size (32) does not match connection size (5) for port 'wDest1_in'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/bufferIdEx.v(10).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/idExB File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 139
+# ** Warning: (vsim-3015) [PCDPC] - Port size (6) does not match connection size (32) for port 'funct'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/ALUcontrol.v(4).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/ac File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 192
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (1) for port 'OpUcontrol'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/ALUcontrol.v(5).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/ac File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 192
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (1) for port 'AluOp'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/ALU.v(6).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/alu File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 198
+# ** Warning: (vsim-3015) [PCDPC] - Port size (32) does not match connection size (1) for port 'zeroFlag_out'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/bufferExMem.v(11).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/exMemB File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 206
+# ** Warning: (vsim-3015) [PCDPC] - Port size (5) does not match connection size (32) for port 'DirRam'. The port definition is at: C:/Users/Dani uwu/Desktop/mips/MemDatos.v(5).
+#    Time: 0 ns  Iteration: 0  Instance: /SinglePath/ram File: C:/Users/Dani uwu/Desktop/mips/singlePath.v Line: 220
+# End time: 13:59:30 on May 22,2026, Elapsed time: 2:31:40
+# Errors: 0, Warnings: 10
